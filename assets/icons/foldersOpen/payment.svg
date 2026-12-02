@@ -1,0 +1,32 @@
+<!--
+  - The MIT License (MIT)
+  -
+  - Copyright (c) 2015-2024 Elior "Mallowigi" Boukhobza
+  -
+  - Permission is hereby granted, free of charge, to any person obtaining a copy
+  - of this software and associated documentation files (the "Software"), to deal
+  - in the Software without restriction, including without limitation the rights
+  - to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+  - copies of the Software, and to permit persons to whom the Software is
+  - furnished to do so, subject to the following conditions:
+  -
+  - The above copyright notice and this permission notice shall be included in all
+  - copies or substantial portions of the Software.
+  -
+  - THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+  - IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+  - FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+  - AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+  - LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+  - OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+  - SOFTWARE.
+  -
+  -->
+
+<svg clip-rule="evenodd" fill-rule="evenodd" stroke-linejoin="round" stroke-miterlimit="1.4142" version="1.1"
+     viewBox="0 0 24 24" width="16px" height="16px" xml:space="preserve" xmlns="http://www.w3.org/2000/svg">
+  <path d="M20,18H4V8H20M20,6H12L10,4H4C2.89,4 2,4.89 2,6V18A2,2 0 0,0 4,20H20A2,2 0 0,0 22,18V8C22,6.89 21.1,6 20,6Z" fill="#66BB6A"
+        data-folderColor="Payment"/>
+    <path d="m 15.999999,6.9597135 v 6.0805735 q 0,0.393912 -0.257256,0.673232 Q 15.485488,13.992838 15.116095,14 H 6.883905 Q 6.5211082,14 6.2638523,13.713519 6.0065963,13.427037 6,13.040287 V 6.9597135 Q 6,6.5658012 6.2638523,6.2864817 6.5277046,6.007162 6.883905,6 h 8.23219 q 0.369393,0 0.626648,0.2864817 0.257256,0.2864816 0.257256,0.6732318 z M 6.7124011,8.091316 H 15.287598 V 6.9597135 q 0,-0.07162 -0.05277,-0.1289168 -0.05277,-0.057296 -0.118731,-0.057296 H 6.883905 q -0.065963,0 -0.1187335,0.057296 -0.05277,0.057296 -0.05277,0.1289168 z m 0,1.6687552 v 3.2802158 q 0,0.07162 0.05277,0.128917 0.05277,0.05729 0.1187335,0.05013 h 8.2321904 q 0.06596,0 0.118733,-0.05729 0.05277,-0.05729 0.05277,-0.128917 V 9.7529093 H 6.7124011 Z m 0,3.4664288 q 0,0 0,-0.05013 0,-0.05013 0,-0.128916 V 6.9597135 q 0,-0.078782 0,-0.1289168 0,-0.050134 0,-0.050134 0,0 0,0.050134 0,0.050134 0,0.1289168 v 6.0805735 q 0,0.07878 0,0.128917 0,0.05013 0,0.05013 z"
+          fill="#C8E6C9" transform="translate(4 4) scale(1.2)" data-folderIconColor="Payment"/>
+</svg>

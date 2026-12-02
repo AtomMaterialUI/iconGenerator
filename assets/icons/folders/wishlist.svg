@@ -1,0 +1,32 @@
+<!--
+  - The MIT License (MIT)
+  -
+  - Copyright (c) 2015-2024 Elior "Mallowigi" Boukhobza
+  -
+  - Permission is hereby granted, free of charge, to any person obtaining a copy
+  - of this software and associated documentation files (the "Software"), to deal
+  - in the Software without restriction, including without limitation the rights
+  - to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+  - copies of the Software, and to permit persons to whom the Software is
+  - furnished to do so, subject to the following conditions:
+  -
+  - The above copyright notice and this permission notice shall be included in all
+  - copies or substantial portions of the Software.
+  -
+  - THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+  - IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+  - FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+  - AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+  - LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+  - OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+  - SOFTWARE.
+  -
+  -->
+
+<svg clip-rule="evenodd" fill-rule="evenodd" stroke-linejoin="round" stroke-miterlimit="1.4142" version="1.1"
+     viewBox="0 0 24 24" width="16px" height="16px" xml:space="preserve" xmlns="http://www.w3.org/2000/svg">
+  <path d="m10 4h-6c-1.11 0-2 .89-2 2v12c0 1.097.903 2 2 2h16c1.097 0 2-.903 2-2v-10c0-1.11-.9-2-2-2h-8l-2-2z" fill="#EC407A"
+        data-folderColor="Wishlist"/>
+    <path d="M 12.000294,14 11.480332,13.481379 Q 10.440409,12.46069 9.7604588,11.726897 9.0805088,10.993103 8.6955371,10.430345 8.3105654,9.8675862 8.1505772,9.3931034 7.990589,8.9186207 8.0005882,8.4275862 q 0,-1.0262069 0.6349533,-1.7268965 Q 9.2704948,6 10.200426,6 q 0.509963,0 0.989928,0.2427586 0.479964,0.2427586 0.80994,0.6786207 0.334975,-0.4358621 0.81494,-0.6786207 Q 13.295199,6 13.800162,6 14.725094,6 15.360047,6.7006897 15.995,7.4013793 16,8.4275862 16,8.9241379 15.855011,9.382069 15.710021,9.84 15.32005,10.402759 q -0.389971,0.562758 -1.074921,1.302069 -0.67995,0.744827 -1.744872,1.79862 z"
+          fill="#F8BBD0" transform="translate(4 4) scale(1.2)" data-folderIconColor="Wishlist"/>
+</svg>
