@@ -14564,6 +14564,15 @@
                pattern="^wally\.toml$"
                icon="/icons/files/wally.svg"
                defaultState="false"/>
+        <regex fileNames="*.wasp.ts"
+               name="Wasp"
+               iconColor="F5C842"
+               url="https://wasp.sh/"
+               priority="100"
+               iconType="FILE"
+               pattern=".*\.wasp\.ts$"
+               icon="/icons/files/wasp.svg"
+               defaultState="false"/>
         <regex fileNames=".watchmanconfig,watchman.json"
                name="Watchman"
                iconColor="7986CB"
