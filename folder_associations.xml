@@ -631,6 +631,15 @@
                iconType="FOLDER"
                pattern="^[\._]?(controllers?|ctrls?)$"
                icon="/controllers.svg"/>
+        <regex folderNames="convex,.convex,_convex"
+               name="Convex"
+               folderColor="E53935"
+               folderIconColor="FFF3E0"
+               priority="100"
+               iconType="FOLDER"
+               pattern="^[\._]?convex$"
+               icon="/convex.svg"
+               defaultState="false"/>
         <regex folderNames="bin,core,support,io,.bin,.core,_support,_io,binary,_binary"
                name="Core"
                folderColor="4DB6AC"
@@ -2703,6 +2712,15 @@
         <!--endregion-->
 
         <!--region T-->
+        <regex folderNames="tailwind,.tailwind,_tailwind,tailwindcss,.tailwindcss,_tailwindcss"
+               name="Tailwind CSS"
+               folderColor="00ACC1"
+               folderIconColor="E0F7FA"
+               priority="100"
+               iconType="FOLDER"
+               pattern="^[\._]?tailwind(css)?$"
+               icon="/tailwind.svg"
+               defaultState="false"/>
         <regex folderNames="target,.target,_target,targets,_targets"
                name="Target"
                folderColor="4DB6AC"
