@@ -7192,6 +7192,15 @@
                pattern=".*\.kicad_.*$"
                icon="/icons/files/kicad.svg"
                defaultState="false"/>
+        <regex fileNames=".kiroignore,kiroignore,*.kiro.hook,*.kiro"
+               name="Kiro"
+               iconColor="7C4DFF"
+               url="https://kiro.dev/"
+               priority="100"
+               iconType="FILE"
+               pattern="^(\.?kiroignore|.*\.kiro(\.hook)?)$"
+               icon="/icons/files/kiro.svg"
+               defaultState="false"/>
         <regex fileNames="kitchen.yml,.kitchen.yml,kitchen.local.yml,kitchen.dev.yaml"
                name="KitchenCI"
                iconColor="5ca645"
