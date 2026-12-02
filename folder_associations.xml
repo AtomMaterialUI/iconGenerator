@@ -971,6 +971,15 @@
                pattern="^[\._]?dvc$"
                icon="/dvc.svg"
                defaultState="false"/>
+        <regex folderNames="$param,$postid"
+               name="Dollar"
+               folderColor="7E57C2"
+               folderIconColor="D1C4E9"
+               priority="100"
+               iconType="FOLDER"
+               pattern="^\$.+$"
+               icon="/dollar.svg"
+               defaultState="false"/>
         <!--endregion-->
 
         <!--region E-->
