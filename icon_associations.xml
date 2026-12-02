@@ -13844,6 +13844,15 @@
                pattern=".*\.txl$"
                icon="/icons/files/txl.svg"
                defaultState="false"/>
+        <regex fileNames="ty.toml,.ty.toml"
+               name="ty"
+               iconColor="46EBE1"
+               url="https://docs.astral.sh/ty/"
+               priority="100"
+               iconType="FILE"
+               pattern="^\.?ty\.toml$"
+               icon="/icons/files/ty.svg"
+               defaultState="false"/>
         <regex fileNames="typedoc.json,typedoc.js"
                name="TypeDoc"
                iconColor="9600FF"
