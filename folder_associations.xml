@@ -2583,6 +2583,15 @@
                iconType="FOLDER"
                pattern="^[\._]?(shared?|common|shared_components)$"
                icon="/shared.svg"/>
+        <regex folderNames="sheets,.sheets,_sheets,sheet,.sheet,_sheet,excel,.excel,_excel,excels,exceles,xlsx,tables,.tables,_tables"
+               name="Sheets"
+               folderColor="43A047"
+               folderIconColor="C8E6C9"
+               priority="100"
+               iconType="FOLDER"
+               pattern="^[\._]?(sheets?|excels?|exceles|xlsx|tables)$"
+               icon="/sheets.svg"
+               defaultState="false"/>
         <regex folderNames="shopify,.shopify,_shopify,section,sections,.section,_sections,.sections,customers,customer,.customers,_customers,.customer,_customer"
                name="Shopify"
                folderColor="5E8E3E"

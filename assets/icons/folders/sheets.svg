@@ -1,0 +1,41 @@
+<!--
+  - The MIT License (MIT)
+  -
+  - Copyright (c) 2015-2024 Elior "Mallowigi" Boukhobza
+  -
+  - Permission is hereby granted, free of charge, to any person obtaining a copy
+  - of this software and associated documentation files (the "Software"), to deal
+  - in the Software without restriction, including without limitation the rights
+  - to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+  - copies of the Software, and to permit persons to whom the Software is
+  - furnished to do so, subject to the following conditions:
+  -
+  - The above copyright notice and this permission notice shall be included in all
+  - copies or substantial portions of the Software.
+  -
+  - THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+  - IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+  - FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+  - AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+  - LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+  - OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+  - SOFTWARE.
+  -
+  -->
+
+<svg clip-rule="evenodd" fill-rule="evenodd" stroke-linejoin="round" stroke-miterlimit="1.4142" version="1.1"
+     viewBox="0 0 24 24" width="16px" height="16px" xml:space="preserve" xmlns="http://www.w3.org/2000/svg">
+  <path d="m10 4h-6c-1.11 0-2 .89-2 2v12c0 1.097.903 2 2 2h16c1.097 0 2-.903 2-2v-10c0-1.11-.9-2-2-2h-8l-2-2z" fill="#43a047"
+        data-folderColor="Sheets"/>
+    <defs>
+    <mask id="Mask" maskUnits="userSpaceOnUse" x="0" y="0" width="500" height="500">
+      <rect width="500" height="500" fill="white"/>
+        <path d="M172.916 209.745V321.516H327.083V209.745H172.916ZM240.364 302.245H192.187V275.266H240.364V302.245ZM240.364 255.995H192.187V229.016H240.364V255.995ZM307.812 302.245H259.635V275.266H307.812V302.245ZM307.812 255.995H259.635V229.016H307.812V255.995Z"
+              fill="black"/>
+    </mask>
+  </defs>
+    <g mask="url(#Mask)" fill="#c8e6c9" data-folderIconColor="Sheets" transform="translate(14 12) scale(0.03) translate(-126.7 -78.7)">
+    <path d="M288.541 163.495V78.7037H149.791C137.014 78.7037 126.666 89.0522 126.666 101.829V394.745C126.666 407.522 137.014 417.87 149.791 417.87H350.208C362.984 417.87 373.333 407.522 373.333 394.745V163.495H288.541Z"/>
+        <path d="M288.54 78.7037L373.332 163.495L330.936 171.204L288.54 163.495L280.832 121.1L288.54 78.7037Z"/>
+  </g>
+</svg>
