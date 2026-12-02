@@ -2493,6 +2493,14 @@
                iconType="FOLDER"
                pattern="^[\._]?(shared?|common|shared_components)$"
                icon="/shared.svg"/>
+        <regex folderNames="shopify,.shopify,_shopify,section,sections,.section,_sections,.sections,customers,customer,.customers,_customers,.customer,_customer"
+               name="Shopify"
+               folderColor="5E8E3E"
+               folderIconColor="DCEDC8"
+               priority="100"
+               iconType="FOLDER"
+               pattern="^[\._]?(shopify|customers?|sections?)$"
+               icon="/shopify.svg" defaultState="false"/>
         <regex folderNames="skeletons,.skeletons,_skeletons,placeholders,.placeholders,_placeholders"
                name="Skeletons"
                folderColor="616161"
