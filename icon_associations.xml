@@ -9287,6 +9287,15 @@
                pattern="^nightwatch\.conf(ig)?\.[cm]?[jt]s$"
                icon="/icons/files/nightwatch.svg"
                defaultState="false"/>
+        <regex fileNames="*.nika.yaml,*.nika.yml"
+               name="Nika"
+               iconColor="1976D2"
+               url="https://nika.sh/"
+               priority="100"
+               iconType="FILE"
+               pattern=".*\.nika\.ya?ml$"
+               icon="/icons/files/nika.svg"
+               defaultState="false"/>
         <regex fileNames="*.nimble"
                name="Nimble"
                iconColor="ffca28"
