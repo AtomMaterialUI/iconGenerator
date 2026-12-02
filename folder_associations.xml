@@ -2088,6 +2088,15 @@
                iconType="FOLDER"
                pattern="^[\._]?openshift$"
                icon="/openshift.svg" defaultState="false"/>
+        <regex folderNames="openspec,.openspec,_openspec"
+               name="OpenSpec"
+               folderColor="616161"
+               folderIconColor="F5F5F5"
+               priority="100"
+               iconType="FOLDER"
+               pattern="^[\._]?openspec$"
+               icon="/openspec.svg"
+               defaultState="false"/>
         <regex
                 folderNames="order,orders,.order,_orders,.orders,list,lists,.list,_lists,.lists,listing,listings,.listing,_listings"
                 name="Orders"
