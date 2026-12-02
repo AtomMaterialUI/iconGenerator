@@ -1026,14 +1026,14 @@
                iconType="FOLDER"
                pattern="^[\._]?(examples?|demos?|samples?)$"
                icon="/examples.svg"/>
-        <regex folderNames="exclude,excludes,external,output,.exclude,_excludes,.external,_external,.output,
+        <regex folderNames="exclude,excludes,external,externals,output,.exclude,_excludes,.external,_external,.externals,_externals,.output,
         export,exports,.exports,exported,.exported"
                name="Exclude"
                folderColor="ff8a65"
                folderIconColor="fbe9e7"
                priority="100"
                iconType="FOLDER"
-               pattern="^[\._]?(excludes?|external|outputs?|exports?|exported)$"
+               pattern="^[\._]?(excludes?|externals?|outputs?|exports?|exported)$"
                icon="/exclude.svg"
                defaultState="false"/>
         <regex folderNames=".expo,.expo-shared"
