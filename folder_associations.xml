@@ -1131,13 +1131,14 @@
                 icon="/fonts.svg"/>
         <regex folderNames="func,.func,funcs,_funcs,function,functions,service,services,lambda,lambdas,
         .functions,_functions,_lambda,.lambda,.services,_services,handler,handlers,.handlers,_handler,rpc,.rpc
-        .rpcs,_rpc,.rpcs,proc,.proc,.procs,_proc,.procs,procedure,procedures,.procedure,.procedures,_procedure,composable,composables,.composable,.composables,_composable"
+        .rpcs,_rpc,.rpcs,proc,.proc,.procs,_proc,.procs,procedure,procedures,.procedure,.procedures,_procedure
+        ,composable,composables,.composable,.composables,_composable,mixin,mixins,.mixin,.mixins,_mixin"
                name="Functions"
                folderColor="039BE5"
                folderIconColor="B3E5FC"
                priority="100"
                iconType="FOLDER"
-               pattern="^[\._]?(funcs?|functions?|services?|lambdas?|handlers?|rpc|procs?|procedures?|composables?)$"
+               pattern="^[\._]?(funcs?|functions?|services?|lambdas?|handlers?|rpc|procs?|procedures?|composables?|mixins?)$"
                icon="/functions.svg"/>
         <!--endregion-->
 
