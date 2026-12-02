@@ -866,6 +866,15 @@
                pattern="^\.devcontainer$"
                icon="/devcontainer.svg"
                defaultState="false"/>
+        <regex folderNames="devops,dev-ops,devsecops,dev-sec-ops,.devops,.dev-ops,_devops,_dev-ops,.devsecops,_devsecops"
+               name="DevOps"
+               folderColor="0288D1"
+               folderIconColor="B3E5FC"
+               priority="100"
+               iconType="FOLDER"
+               pattern="^[\._]?(devops|dev-ops|devsecops|dev-sec-ops)$"
+               icon="/devops.svg"
+               defaultState="false"/>
         <regex folderNames="dist,out,build,release,distributions,.distributions,_out,.out,.dist,_dist,_build,
         .build,.release,_release,builds,releases"
                name="Dist"
