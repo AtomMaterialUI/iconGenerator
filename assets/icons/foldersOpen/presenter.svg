@@ -1,0 +1,38 @@
+<!--
+  - The MIT License (MIT)
+  -
+  - Copyright (c) 2015-2024 Elior "Mallowigi" Boukhobza
+  -
+  - Permission is hereby granted, free of charge, to any person obtaining a copy
+  - of this software and associated documentation files (the "Software"), to deal
+  - in the Software without restriction, including without limitation the rights
+  - to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+  - copies of the Software, and to permit persons to whom the Software is
+  - furnished to do so, subject to the following conditions:
+  -
+  - The above copyright notice and this permission notice shall be included in all
+  - copies or substantial portions of the Software.
+  -
+  - THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+  - IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+  - FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+  - AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+  - LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+  - OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+  - SOFTWARE.
+  -
+  -->
+
+<svg clip-rule="evenodd" fill-rule="evenodd" stroke-linejoin="round" stroke-miterlimit="1.4142" version="1.1"
+     viewBox="0 0 24 24" width="16px" height="16px" xml:space="preserve" xmlns="http://www.w3.org/2000/svg">
+  <path d="M20,18H4V8H20M20,6H12L10,4H4C2.89,4 2,4.89 2,6V18A2,2 0 0,0 4,20H20A2,2 0 0,0 22,18V8C22,6.89 21.1,6 20,6Z" fill="#26c6da"
+        data-folderColor="Presenter"/>
+    <g fill="#E0F7FA" transform="translate(14 12) scale(0.0225) translate(-100 -105)" data-folderIconColor="Presenter">
+    <g transform="translate(0 600) scale(0.1 -0.1)">
+      <path d="M4708 4890 c-40 -21 -81 -83 -93 -137 -11 -54 11 -105 122 -274 58 -90 133 -220 165 -289 50 -109 62 -147 88 -280 27 -140 30 -174 30 -355 0 -181 -3 -215 -30 -355 -26 -133 -38 -171 -88 -280 -32 -69 -105 -197 -162 -284 -118 -182 -136 -228 -120 -298 14 -58 68 -123 116 -138 50 -17 120 -5 167 27 44 30 158 180 233 303 124 208 197 397 250 652 22 106 24 141 24 371 0 285 -12 372 -85 612 -87 289 -338 689 -461 735 -41 16 -116 11 -156 -10z"/>
+        <path d="M2428 4309 c-56 -8 -138 -38 -233 -87 -65 -33 -194 -159 -254 -248 -35 -52 -56 -100 -82 -185 -30 -102 -34 -126 -34 -234 0 -108 4 -132 35 -235 61 -206 188 -360 365 -445 126 -60 197 -82 295 -90 141 -11 255 8 387 65 170 73 244 135 342 284 34 53 57 105 82 187 31 104 34 125 34 239 -1 116 -3 133 -37 240 -44 138 -96 217 -214 330 -69 66 -94 82 -187 123 -65 29 -134 51 -175 57 -79 11 -244 11 -324 -1z"/>
+        <path d="M4030 4194 c-49 -21 -70 -42 -96 -99 -32 -67 -30 -110 7 -207 104 -269 104 -397 0 -666 -35 -93 -38 -140 -12 -197 39 -84 106 -130 178 -122 88 10 161 99 235 287 60 152 68 194 68 365 0 170 -8 213 -67 359 -59 148 -90 201 -140 246 -58 51 -110 61 -173 34z"/>
+        <path d="M2350 2514 c-19 -3 -69 -11 -110 -18 -41 -8 -95 -17 -120 -21 -25 -4 -83 -17 -130 -30 -47 -13 -105 -27 -130 -31 -76 -11 -370 -119 -486 -177 -152 -77 -241 -149 -299 -242 -87 -139 -90 -152 -90 -385 0 -204 0 -205 27 -251 34 -58 107 -125 166 -152 47 -22 47 -22 1417 -22 1370 0 1370 0 1417 22 59 27 132 94 166 152 27 46 27 47 27 252 0 206 0 206 -47 300 -26 52 -63 113 -82 135 -124 145 -461 302 -836 390 -294 68 -349 76 -610 79 -135 2 -261 1 -280 -1z"/>
+    </g>
+  </g>
+</svg>

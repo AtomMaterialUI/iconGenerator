@@ -2205,6 +2205,15 @@
                iconType="FOLDER"
                pattern="^[\._]?postman?$"
                icon="/postman.svg"/>
+        <regex folderNames="presenter,presenters,.presenter,_presenter"
+               name="Presenter"
+               folderColor="26C6DA"
+               folderIconColor="E0F7FA"
+               priority="100"
+               iconType="FOLDER"
+               pattern="^[\._]?presenters?$"
+               icon="/presenter.svg"
+               defaultState="false"/>
         <regex folderNames="prompt,prompts,.prompt,_prompts"
                name="Prompts"
                folderColor="5C6BC0"
