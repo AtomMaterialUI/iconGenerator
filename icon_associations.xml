@@ -15334,6 +15334,15 @@
                pattern=".*\.(zpl|zmpl|zimpl)$"
                icon="/icons/files/zimpl.svg"
                defaultState="false"/>
+        <regex fileNames="*.zod.ts,*.z.ts"
+               name="Zod"
+               iconColor="448AFF"
+               url="https://zod.dev/"
+               priority="100"
+               iconType="FILE"
+               pattern=".*\.z(od)?\.ts$"
+               icon="/icons/files/zod.svg"
+               defaultState="false"/>
         <regex fileNames="zorinos.iso,zorinos.deb"
                name="ZorinOS"
                iconColor="17a0e9"
