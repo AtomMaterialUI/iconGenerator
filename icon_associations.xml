@@ -10854,6 +10854,15 @@
                url="https://pytest-cov.readthedocs.io/"
                icon="/icons/files/pytest.svg"
                defaultState="false"/>
+        <regex fileNames="*.pth,*.pwf"
+               name="PyTorch"
+               iconColor="F4511E"
+               url="https://pytorch.org/"
+               priority="100"
+               iconType="FILE"
+               pattern=".*\.(pth|pwf)$"
+               icon="/icons/files/pytorch.svg"
+               defaultState="false"/>
         <regex fileNames="*.py.typed,*.typed,*.pypi,*.pytyped,*.pytd"
                name="PyTyped"
                iconColor="467fbf"
