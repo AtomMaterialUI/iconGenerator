@@ -12754,6 +12754,16 @@
                pattern="^\.solidarity(\.json)?$"
                icon="/icons/files/solidarity.svg"
                defaultState="false"/>
+        <regex fileNames="*.jsx,*.tsx"
+               name="SolidJS"
+               iconColor="0AA0EF"
+               url="https://www.solidjs.com/"
+               priority="1"
+               iconType="FILE"
+               iconPack="SOLID"
+               pattern=".*\.(jsx|tsx)$"
+               icon="/icons/files/solidjs.svg"
+               defaultState="false"/>
         <regex fileNames="*.sonarrc"
                name="Sonar"
                iconColor="1e88e5"
