@@ -3955,6 +3955,14 @@
                iconType="FILE"
                pattern="(manage|settings|urls|[aw]sgi)\.py$"
                icon="/icons/files/djangoconfig.svg"/>
+        <regex fileNames="DISCLAIMER,DISCLAIMER.md,DISCLAIMER.txt,DISCLAIMER.rst,DISCLAIMER.adoc"
+               name="Disclaimer"
+               iconColor="FFB300"
+               priority="100"
+               iconType="FILE"
+               pattern="^disclaimer(\.(md|txt|rst|adoc))?$"
+               icon="/icons/files/disclaimer.svg"
+               defaultState="false"/>
         <regex fileNames="*.djt,*.django"
                name="Django"
                iconColor="2aa473"
