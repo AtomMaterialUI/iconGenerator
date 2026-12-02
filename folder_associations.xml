@@ -535,6 +535,15 @@
                pattern="^[\._]?cnab$"
                icon="/cnab.svg"
                defaultState="false"/>
+        <regex folderNames="cnb,.cnb,_cnb"
+               name="CNB"
+               folderColor="FF6E40"
+               folderIconColor="FFCCBC"
+               priority="100"
+               iconType="FOLDER"
+               pattern="^[\._]?cnb$"
+               icon="/cnb.svg"
+               defaultState="false"/>
         <regex folderNames="cobol,.cobol,_cobol"
                name="Cobol"
                folderColor="0288d1"
