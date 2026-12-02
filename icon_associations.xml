@@ -10532,6 +10532,15 @@
                iconType="FILE"
                pattern=".*\.(pgsql|psql|plpgsql)$"
                icon="/icons/files/pgsql.svg"/>
+        <regex fileNames="graphile.config.ts,graphile.config.js,graphile.config.mjs,postgraphile.config.ts,postgraphile.config.js,postgraphile.config.mjs"
+               name="Postgraphile"
+               iconColor="1E88E5"
+               url="https://postgraphile.org/"
+               priority="100"
+               iconType="FILE"
+               pattern="^(post)?graphile\.config\.[cm]?[jt]s$"
+               icon="/icons/files/postgraphile.svg"
+               defaultState="false"/>
         <regex fileNames="*.pcss,*.postcss"
                name="PostCSS"
                iconColor="D33534"

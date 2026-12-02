@@ -2170,6 +2170,15 @@
                iconType="FOLDER"
                pattern="^[\._]?posts?$"
                icon="/posts.svg"/>
+        <regex folderNames="graphile,.graphile,_graphile,graphile-plugins,postgraphile,.postgraphile,_postgraphile,postgraphile-plugins"
+               name="Postgraphile"
+               folderColor="0288D1"
+               folderIconColor="E1F5FE"
+               priority="100"
+               iconType="FOLDER"
+               pattern="^[\._]?(post)?graphile(-plugins)?$"
+               icon="/postgraphile.svg"
+               defaultState="false"/>
         <regex folderNames="postman,.postman,_postman"
                name="Postman"
                folderColor="ff6e40"
@@ -2590,14 +2599,14 @@
                iconType="FOLDER"
                pattern="^[\._]?(skeletons?|placeholders?)$"
                icon="/skeletons.svg" defaultState="false"/>
-        <regex folderNames="skill,skills,.skill,_skills,instructions,instruction,.instructions,_instructions"
+        <regex folderNames="skill,skills,.skill,_skills,instructions,instruction,.instructions,_instructions,plans,plan,.plans,_plans,superpowers,.superpowers,_superpowers"
                name="Skills"
                folderColor="616161"
                folderIconColor="FFA726"
                priority="100"
                iconType="FOLDER"
                defaultState="false"
-               pattern="^[\._]?(skills?|instructions?)$"
+               pattern="^[\._]?(skills?|instructions?|plans?|superpowers?)$"
                icon="/skill.svg"
         />
 
