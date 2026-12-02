@@ -171,6 +171,15 @@
                 pattern="^[\._]?(group_vars|host_vars|vars|roles|playbooks|ansible|collections)$"
                 icon="/ansible.svg"
                 defaultState="false"/>
+        <regex folderNames="anthropic,.anthropic,_anthropic,claude,.claude,_claude"
+               name="Anthropic"
+               folderColor="D97757"
+               folderIconColor="FBE9E7"
+               priority="100"
+               iconType="FOLDER"
+               pattern="^[\._]?(anthropic|claude)$"
+               icon="/anthropic.svg"
+               defaultState="false"/>
         <regex folderNames=".api,.apis,.rest,api,apis,rest,_api,parsers,.parsers,_parsers"
                name="Api"
                folderColor="FFF176"
@@ -1090,6 +1099,15 @@
                iconType="FOLDER"
                pattern="^[\._]?eslint(-.*)?$"
                icon="/eslint.svg"
+               defaultState="false"/>
+        <regex folderNames="evaluation,evaluations,eval,evals,.eval,_eval,.evals,_evals"
+               name="Evaluation"
+               folderColor="66BB6A"
+               folderIconColor="C8E6C9"
+               priority="100"
+               iconType="FOLDER"
+               pattern="^[\._]?(evaluations?|evals?)$"
+               icon="/evaluation.svg"
                defaultState="false"/>
         <regex folderNames="event,events,.event,_events,.events,signal,signals,.signal,_signals"
                name="Events"
@@ -2053,6 +2071,15 @@
                iconType="FOLDER"
                pattern="^[\._]?obsidian$"
                icon="/obsidian.svg" defaultState="false"/>
+        <regex folderNames="openai,.openai,_openai,codex,.codex,_codex"
+               name="OpenAI"
+               folderColor="10A37F"
+               folderIconColor="B2DFDB"
+               priority="100"
+               iconType="FOLDER"
+               pattern="^[\._]?(openai|codex)$"
+               icon="/openai.svg"
+               defaultState="false"/>
         <regex folderNames="openshift,.openshift,_openshift"
                name="OpenShift"
                folderColor="c62828"
