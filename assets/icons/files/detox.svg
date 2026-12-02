@@ -1,0 +1,38 @@
+<!--
+  - The MIT License (MIT)
+  -
+  - Copyright (c) 2015-2024 Elior "Mallowigi" Boukhobza
+  -
+  - Permission is hereby granted, free of charge, to any person obtaining a copy
+  - of this software and associated documentation files (the "Software"), to deal
+  - in the Software without restriction, including without limitation the rights
+  - to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+  - copies of the Software, and to permit persons to whom the Software is
+  - furnished to do so, subject to the following conditions:
+  -
+  - The above copyright notice and this permission notice shall be included in all
+  - copies or substantial portions of the Software.
+  -
+  - THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+  - IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+  - FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+  - AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+  - LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+  - OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+  - SOFTWARE.
+  -
+  -->
+
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 -92 514 514" width="16px" height="16px">
+    <defs>
+        <mask id="Mask" maskUnits="userSpaceOnUse" x="0" y="0" width="514" height="330">
+            <rect width="514" height="330" fill="white"/>
+            <path d="M3525 2099 c-658 -51 -1129 -73 -1395 -63 -85 3 -270 17 -410 31 -304 31 -513 34 -614 9 -195 -47 -321 -183 -378 -408 -42 -167 -9 -322 92 -431 151 -165 482 -269 970 -306 421 -32 1053 -37 1376 -11 653 54 1032 207 1149 463 57 123 56 259 -3 410 -107 276 -286 346 -787 306z m-2215 -539 c242 -13 806 -30 1040 -30 173 -1 188 -2 229 -24 l44 -23 -49 -18 c-27 -9 -62 -23 -79 -30 -55 -23 -121 -26 -374 -15 -389 16 -676 49 -961 110 -190 41 -215 51 -115 45 44 -3 163 -10 265 -15z"
+                  fill="black" transform="translate(0 330) scale(0.1 -0.1)"/>
+        </mask>
+    </defs>
+    <g mask="url(#Mask)" fill="#BDBDBD" data-iconColor="Detox">
+        <path d="M2275 3175 c-562 -68 -1050 -255 -1399 -535 -100 -81 -271 -261 -330 -348 -27 -39 -53 -72 -57 -72 -3 0 -12 7 -19 15 -18 21 -77 19 -116 -6 -130 -80 -266 -458 -267 -739 0 -132 21 -192 78 -216 20 -8 40 -12 44 -10 5 3 11 -54 14 -127 6 -146 20 -206 73 -307 195 -373 790 -629 1699 -730 340 -38 706 -36 1130 6 1013 99 1626 390 1823 866 31 75 62 203 62 258 0 17 12 54 28 83 24 46 27 65 30 162 8 276 -143 686 -281 760 -32 17 -41 18 -69 7 -28 -10 -33 -9 -47 10 -88 126 -325 367 -458 465 -305 226 -672 367 -1128 432 -288 41 -597 51 -810 26z"
+              transform="translate(0 330) scale(0.1 -0.1)"/>
+    </g>
+</svg>

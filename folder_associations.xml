@@ -1583,6 +1583,15 @@
                iconType="FOLDER"
                pattern="^[\._]?(jsons?|serializers?)$"
                icon="/json.svg"/>
+        <regex folderNames="jules,.jules,_jules"
+               name="Jules"
+               folderColor="5C4EE5"
+               folderIconColor="E8E4FF"
+               priority="100"
+               iconType="FOLDER"
+               pattern="^[\._]?jules$"
+               icon="/jules.svg"
+               defaultState="false"/>
         <regex folderNames="junie,.junie,_junie"
                name="Junie"
                folderColor="47E054"
