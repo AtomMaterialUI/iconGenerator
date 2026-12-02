@@ -2915,6 +2915,15 @@
                pattern="^codemirror\.([cm]?js|ts|css)$"
                icon="/icons/files/codemirror.svg"
                defaultState="false"/>
+        <regex fileNames=".codemodrc.json"
+               name="Codemod"
+               iconColor="D6FF62"
+               url="https://codemod.com/"
+               priority="100"
+               iconType="FILE"
+               pattern="^\.codemodrc\.json$"
+               icon="/icons/files/codemod.svg"
+               defaultState="false"/>
         <regex fileNames="codeowners,CODEOWNERS"
                name="Codeowners"
                iconColor="afb42b"

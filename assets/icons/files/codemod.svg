@@ -1,0 +1,32 @@
+<!--
+  - The MIT License (MIT)
+  -
+  - Copyright (c) 2015-2024 Elior "Mallowigi" Boukhobza
+  -
+  - Permission is hereby granted, free of charge, to any person obtaining a copy
+  - of this software and associated documentation files (the "Software"), to deal
+  - in the Software without restriction, including without limitation the rights
+  - to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+  - copies of the Software, and to permit persons to whom the Software is
+  - furnished to do so, subject to the following conditions:
+  -
+  - The above copyright notice and this permission notice shall be included in all
+  - copies or substantial portions of the Software.
+  -
+  - THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+  - IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+  - FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+  - AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+  - LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+  - OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+  - SOFTWARE.
+  -
+  -->
+
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="10 5 110 110" width="16px" height="16px">
+    <g fill="#d6ff62" data-iconColor="Codemod">
+        <path d="M19.2012 91.7687L45.2569 25.0562H53.9419L27.795 91.7687H19.2012Z"/>
+        <path d="M70.9215 45.2917C82.2866 45.2917 90.2328 51.7593 91.8051 61.8314H83.1199C81.6415 56.1033 77.0207 53.0524 71.2009 53.0524C62.9781 53.0524 57.3412 59.3344 57.3412 69.1297C57.3412 78.9249 62.6072 85.1156 70.8327 85.1156C77.0233 85.1156 81.6441 81.882 83.2139 76.5218H91.8991C90.1438 86.3172 81.7355 92.8761 70.8327 92.8761C57.5267 92.8761 48.75 83.4517 48.75 69.2211C48.75 54.9906 57.7122 45.2892 70.9265 45.2892L70.9215 45.2917Z"/>
+        <path d="M96.5176 86.4088C96.5176 82.8042 99.5659 79.8473 103.171 79.8473C106.775 79.8473 109.733 82.8042 109.733 86.4088C109.733 90.0134 106.684 92.8764 103.171 92.8764C99.6574 92.8764 96.5176 89.9195 96.5176 86.4088Z"/>
+    </g>
+</svg>

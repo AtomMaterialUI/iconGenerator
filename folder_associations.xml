@@ -526,6 +526,15 @@
                pattern="^[\._]?cobol$"
                icon="/cobol.svg"
                defaultState="false"/>
+        <regex folderNames="codemod,codemods,.codemod,.codemods,_codemod,_codemods"
+               name="Codemod"
+               folderColor="7CB342"
+               folderIconColor="FFF9C4"
+               priority="100"
+               iconType="FOLDER"
+               pattern="^[\._]?codemods?$"
+               icon="/codemod.svg"
+               defaultState="false"/>
         <regex folderNames="codesandbox,.codesandbox,_codesandbox"
                name="CodeSandbox"
                folderColor="546E7A"
