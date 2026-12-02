@@ -1,0 +1,39 @@
+<!--
+  - The MIT License (MIT)
+  -
+  - Copyright (c) 2015-2024 Elior "Mallowigi" Boukhobza
+  -
+  - Permission is hereby granted, free of charge, to any person obtaining a copy
+  - of this software and associated documentation files (the "Software"), to deal
+  - in the Software without restriction, including without limitation the rights
+  - to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+  - copies of the Software, and to permit persons to whom the Software is
+  - furnished to do so, subject to the following conditions:
+  -
+  - The above copyright notice and this permission notice shall be included in all
+  - copies or substantial portions of the Software.
+  -
+  - THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+  - IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+  - FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+  - AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+  - LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+  - OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+  - SOFTWARE.
+  -
+  -->
+
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="161 161 760 760" width="16px" height="16px">
+    <g fill="#00acc1" data-iconColor="Trivy">
+        <path d="M540.11,451.16c0.04,0,0.09,0,0.13,0c7.1,0.01,12.97-5.44,12.97-12.54V203.35l-13.24-7.39l-13.19,7.37 v235.31c0,7.1,5.87,12.57,12.97,12.53C539.87,451.16,539.99,451.16,540.11,451.16z"/>
+        <path d="M460.7,557.95L242.42,704.45v16.68l12.43,6.81L475.4,579.92c5.67-3.8,7.07-11.39,3.41-17.14 c-0.16-0.24-0.31-0.49-0.46-0.74C474.56,555.94,466.65,553.95,460.7,557.95z"/>
+        <path d="M604.78,580.04l220.35,147.89l12.4-6.8v-16.72L619.48,558.07c-5.96-4-13.87-2.02-17.67,4.07 c-0.14,0.23-0.29,0.46-0.44,0.7C597.69,568.61,599.09,576.22,604.78,580.04z"/>
+        <path d="M863.96,361.73v-15.12l-13.53-7.56l-1-0.53L552.87,172.91l-12.9-7.19l-12.84,7.19l-296.6,165.61 l-1.01,0.53l-13.53,7.56v15.12l-1.01,0.58l1.01,0.53v15.07v358.87l13.74,7.51l288.89,158.27l3.65,2.01l17.76,9.73l17.71-9.73 l3.65-2.01l288.89-158.27l13.69-7.51V377.9v-15.01l1.06-0.58L863.96,361.73z M553.55,876.76V609.75 c0-7.28-5.95-13.22-13.23-13.21l-0.2,0l-0.14,0c-7.28-0.01-13.23,5.94-13.23,13.22v267.01L254.85,727.94l-12.43-6.81v-16.68 V375.15l216.49,118.61c6.25,3.42,14.18,1.12,17.63-5.11l0.15-0.28c3.49-6.31,1.17-14.31-5.15-17.77L257.85,353.53 l268.93-150.21l13.19-7.37l13.24,7.39l268.88,150.18L608.24,470.7c-6.29,3.45-8.26,11.32-4.77,17.58 c0.06,0.11,0.12,0.21,0.18,0.32c3.43,6.21,11.06,8.67,17.28,5.27l216.6-118.71v329.26v16.72l-12.4,6.8L553.55,876.76z"/>
+        <circle cx="540.11" cy="523.85" r="38.35"/>
+        <path d="M744.84,340.83l-207.13-116.1c-6.37-3.57-8.63-11.62-5.07-17.99l0,0c3.57-6.37,11.62-8.63,17.99-5.07 l207.13,116.1c6.37,3.57,8.63,11.62,5.07,17.99l0,0C759.26,342.13,751.21,344.4,744.84,340.83z"/>
+        <path d="M654.07,349.79l-116.36-65.22c-6.37-3.57-8.63-11.62-5.07-17.99h0c3.57-6.37,11.62-8.63,17.99-5.07 l116.36,65.22c6.37,3.57,8.63,11.62,5.07,17.99v0C668.49,351.09,660.44,353.36,654.07,349.79z"/>
+        <path d="M692.19,371.16L692.19,371.16c-6.37-3.57-8.63-11.62-5.07-17.99v0c3.57-6.37,11.62-8.63,17.99-5.07l0,0 c6.37,3.57,8.63,11.62,5.07,17.99v0C706.61,372.46,698.56,374.72,692.19,371.16z"/>
+        <path d="M576.65,368.26l-38.64-21.66c-6.37-3.57-8.63-11.62-5.07-17.99v0c3.57-6.37,11.62-8.63,17.99-5.07 l38.64,21.66c6.37,3.57,8.63,11.62,5.07,17.99v0C591.07,369.56,583.02,371.83,576.65,368.26z"/>
+        <path d="M634.96,403.86l-22.37-12.54c-6.37-3.57-8.63-11.62-5.07-17.99l0,0c3.57-6.37,11.62-8.63,17.99-5.07 l22.37,12.54c6.37,3.57,8.63,11.62,5.07,17.99v0C649.39,405.16,641.33,407.43,634.96,403.86z"/>
+    </g>
+</svg>
