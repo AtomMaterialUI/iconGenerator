@@ -3936,6 +3936,14 @@
                iconType="FILE"
                pattern=".*\.(django|djt)$"
                icon="/icons/files/django.svg"/>
+        <regex fileNames=".djlint.toml,djlint.toml,.djlintrc"
+               name="djLint"
+               iconColor="E8B400"
+               url="https://djlint.com/"
+               priority="100"
+               iconType="FILE"
+               pattern="^\.?djlint(\.toml|rc)$"
+               icon="/icons/files/djlint.svg"/>
         <regex fileNames="*.dll,*.dlc"
                name="DLL"
                iconColor="90A4AE"
