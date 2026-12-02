@@ -8068,6 +8068,15 @@
                pattern=".*\.moo$"
                icon="/icons/files/mercury.svg"
                defaultState="false"/>
+        <regex fileNames=".mergify.yml,.mergify/config.yml,.github/mergify.yml"
+               name="Mergify"
+               iconColor="1cb893"
+               url="https://mergify.com/"
+               priority="100"
+               iconType="FILE"
+               pattern="^(\.mergify\.yml|\.mergify/config\.yml|\.github/mergify\.yml)$"
+               icon="/icons/files/mergify.svg"
+               defaultState="false"/>
         <regex fileNames="*.merlin"
                name="Merlin"
                iconColor="42a5f5"
