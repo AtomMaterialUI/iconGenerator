@@ -428,6 +428,15 @@
                pattern="^[\._]?cake$"
                icon="/cake.svg"
                defaultState="false"/>
+        <regex folderNames="c,.c,_c,h,.h,_h"
+               name="C"
+               folderColor="EF5350"
+               folderIconColor="FFCDD2"
+               priority="100"
+               iconType="FOLDER"
+               pattern="^[\._]?[ch]$"
+               icon="/c.svg"
+               defaultState="false"/>
         <regex
                 folderNames="cart,carts,.cart,.carts,_cart,shop,shops,.shop,basket,baskets,_basket,.baskets,marketing,.marketing,products,.products,sku,skus,.sku,.skus"
                 name="Cart"
@@ -544,6 +553,15 @@
                pattern="^[\._]?codesandbox$"
                icon="/codesandbox.svg"
                defaultState="false"/>
+        <regex folderNames="cogs,cog,.cogs,.cog,_cogs,_cog"
+               name="Cogs"
+               folderColor="42A5F5"
+               folderIconColor="FDD835"
+               priority="100"
+               iconType="FOLDER"
+               pattern="^[\._]?cogs?$"
+               icon="/cogs.svg"
+               defaultState="false"/>
         <regex
                 folderNames="component,components,widget,widgets,element,elements,ui,.components,_widget,.widgets,.elements,directive,.directives,_directives"
                 name="Components"
@@ -657,6 +675,15 @@
                iconType="FOLDER"
                pattern="^[\._]?coverage$"
                icon="/coverage.svg"/>
+        <regex folderNames="cpp,c++,.cpp,.c++,_cpp,_c++"
+               name="C++"
+               folderColor="1E88E5"
+               folderIconColor="BBDEFB"
+               priority="100"
+               iconType="FOLDER"
+               pattern="^[\._]?(cpp|c\+\+)$"
+               icon="/cpp.svg"
+               defaultState="false"/>
         <regex folderNames="crate,crates,.crate,_crates"
                name="Crates"
                folderColor="ff7043"

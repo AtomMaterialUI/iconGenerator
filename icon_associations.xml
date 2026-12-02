@@ -14753,6 +14753,15 @@
                pattern="^wrangler\.(toml|json|jsonc)$"
                icon="/icons/files/wrangler.svg"
                defaultState="false"/>
+        <regex fileNames="*.wpp"
+               name="W++"
+               iconColor="42A5F5"
+               url="https://wplusplus.org"
+               priority="100"
+               iconType="FILE"
+               pattern=".*\.wpp$"
+               icon="/icons/files/wplusplus.svg"
+               defaultState="false"/>
         <regex fileNames="*.wurst"
                name="WurstScript"
                iconColor="40babe"
