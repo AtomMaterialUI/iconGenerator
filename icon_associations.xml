@@ -7123,6 +7123,14 @@
                pattern="^(kdu|kocan)\.config\.[cm]?(js|ts)$"
                icon="/icons/files/kdu.svg"
                defaultState="false"/>
+        <regex fileNames="*.kelft"
+               name="Kelft"
+               iconColor="14F591"
+               priority="100"
+               iconType="FILE"
+               pattern=".*\.kelft$"
+               icon="/icons/files/kelft.svg"
+               defaultState="false"/>
         <regex fileNames="*.ks"
                name="KerboScript"
                iconColor="044699"
