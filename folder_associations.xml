@@ -26,6 +26,15 @@
 <associations>
     <associations>
         <!--region A-->
+        <regex folderNames="a11y,.a11y,_a11y,accessibility,.accessibility,_accessibility,wcag,.wcag,_wcag"
+               name="A11y"
+               folderColor="F06292"
+               folderIconColor="FCE4EC"
+               priority="100"
+               iconType="FOLDER"
+               pattern="^[\._]?(a11y|accessibility|wcag)$"
+               icon="/a11y.svg"
+               defaultState="false"/>
         <regex folderNames=".acf,acf,_acf,.acf-json"
                name="ACF"
                folderColor="00ad9f"
