@@ -1254,6 +1254,15 @@
                iconType="FOLDER"
                pattern="^[\._]?grit$"
                icon="/gritql.svg"/>
+        <regex folderNames="grpc,.grpc,_grpc"
+               name="gRPC"
+               folderColor="00897B"
+               folderIconColor="E0F2F1"
+               priority="100"
+               iconType="FOLDER"
+               pattern="^[\._]?grpc$"
+               icon="/grpc.svg"
+               defaultState="false"/>
         <regex folderNames="grunt,.grunt,_grunt,gruntfile,.gruntfiles,_gruntfiles"
                name="Grunt"
                folderColor="C17900"
