@@ -2760,6 +2760,15 @@
                iconType="FOLDER"
                pattern="^[\._]?(styl|stylus)$"
                icon="/stylus.svg" defaultState="false"/>
+        <regex folderNames="subatom,.subatom,_subatom,.subatoms,_subatoms"
+               name="Subatom"
+               folderColor="7CB342"
+               folderIconColor="E0F7FA"
+               priority="100"
+               iconType="FOLDER"
+               pattern="^[\._]?subatoms?$"
+               icon="/subatom.svg"
+               defaultState="false"/>
         <regex folderNames="sublime,.sublime,_sublime"
                name="Sublime"
                folderColor="616161"
