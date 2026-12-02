@@ -9650,6 +9650,14 @@
                pattern=".*\.nxc$"
                icon="/icons/files/nxc.svg"
                defaultState="false"/>
+        <regex fileNames="*.nxd"
+               name="NXD"
+               iconColor="536DFE"
+               priority="100"
+               iconType="FILE"
+               pattern=".*\.nxd$"
+               icon="/icons/files/nxd.svg"
+               defaultState="false"/>
         <!--endregion-->
 
         <!--region O -->
