@@ -1,0 +1,29 @@
+<!--
+  - The MIT License (MIT)
+  -
+  - Copyright (c) 2015-2024 Elior "Mallowigi" Boukhobza
+  -
+  - Permission is hereby granted, free of charge, to any person obtaining a copy
+  - of this software and associated documentation files (the "Software"), to deal
+  - in the Software without restriction, including without limitation the rights
+  - to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+  - copies of the Software, and to permit persons to whom the Software is
+  - furnished to do so, subject to the following conditions:
+  -
+  - The above copyright notice and this permission notice shall be included in all
+  - copies or substantial portions of the Software.
+  -
+  - THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+  - IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+  - FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+  - AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+  - LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+  - OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+  - SOFTWARE.
+  -
+  -->
+
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" width="16px" height="16px">
+    <path transform="translate(2.7 2.4) scale(0.0292)" fill="#4db6ac" data-iconColor="Canopy"
+          d="M443.939 186.481C463.651 184.852 480.766 187.337 494.385 194.32C563.565 214.14 652.133 270.575 734.017 352.458C869.357 487.798 935.186 641.398 881.05 695.533C826.914 749.669 673.313 683.84 537.973 548.501C503.924 514.453 474.276 479.247 449.829 444.762C425.448 479.094 395.917 514.132 362.026 548.023C226.685 683.362 73.0838 749.191 18.9476 695.055C-25.384 640.919 30.6403 487.319 165.981 351.98C249.964 267.997 340.978 210.78 410.895 192.385C420.507 188.495 431.608 186.563 443.939 186.481Z"/>
+</svg>

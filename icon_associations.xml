@@ -2491,6 +2491,15 @@
                pattern=".*\.cds$"
                icon="/icons/files/cap.svg"
                defaultState="false"/>
+        <regex fileNames="canopy.json"
+               name="Canopy"
+               iconColor="4DB6AC"
+               url="https://canopy.8starlabs.com/"
+               priority="100"
+               iconType="FILE"
+               pattern="^canopy\.json$"
+               icon="/icons/files/canopy.svg"
+               defaultState="false"/>
         <regex fileNames="capacitor.config.js,capacitor.config.mjs,capacitor.config.ts,capacitor.config.json"
                name="Capacitor"
                iconColor="4fc3f7"
